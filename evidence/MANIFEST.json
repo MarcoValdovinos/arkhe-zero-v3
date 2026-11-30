@@ -10,8 +10,8 @@
   "archivos": [
     {
       "path": ".gitignore",
-      "sha256": "a0494ff3b9e3dfb085394eab0f56edd5c539835af5fc04dbcf6ad9e8ba2e72c6",
-      "sha512": "3ad04679163a6e9f4a3c4cc469e0ec635611c84d6d773b4d38f69e7975a0f4ef3bc723c03ded9331fc63957b2f22f67716c0d8852efb7ef957f76a262729574d"
+      "sha256": "0110636c856d8db6787f384e19388f998f63852274127c22dfc1194ff1ee1fe6",
+      "sha512": "bbdc08afb494116574b1939794265f5fc924c8899240d04bff9bcbdfa01070987486cdd1c5b38915e3cf5203d7da663bdbac76f0201f6a0db803bfc8e57b8e8a"
     },
     {
       "path": "LICENSE",
@@ -30,13 +30,13 @@
     },
     {
       "path": "docs/certificado.html",
-      "sha256": "ba5beec70099185beaeeaf2e71950e9e43aacc969852a5ac8b81225675262ffb",
-      "sha512": "0334052a6b30f7fd40be0df1231f747d482b136a12efb21aa3efa7c459809c5bd18647683dda9866684324196cdcbd6aae24d7d01e1d03da4d728de80081a827"
+      "sha256": "d92b85c265adb38cb10b3d09ce9b72535de0c9043f52ca5a3e632db10c3c3921",
+      "sha512": "9c6cb4de0f9d39b02e29c840149cb3b958dbe388a19376d044a7d186c1baed63bbe27202dfdd2bb668d02f1a0191eb86d7ec838298c01c7f8581371ebdfe569b"
     },
     {
       "path": "docs/index.html",
-      "sha256": "f3ba153ac94e7c9396bdde3b1e8214adb860398a1a10bbcc59f2233ad6b46751",
-      "sha512": "d1e4fd6c15de8699a648f4740912dd08d5db81e2304cbb6677c1109098d39360c2b06d4a037aebbeb055337eb7db4ab3ca90a9572ece996c32cd922768d54d67"
+      "sha256": "05fc835289717724c230088325a735ab738b1b7bda492144c5a36edab679db37",
+      "sha512": "ba6fa80e042b74251b1a7934a5adcaed41cd208793bdc0787368cc9a80a1426acfa9281f43c8121dad479ac89e1bc780fbcd717119dfdf9089a7eeb43fad46d7"
     },
     {
       "path": "docs/verifier.html",
@@ -109,11 +109,12 @@
       "sha512": "519a3e8d6c73fecdc5e2b01984b68369ca0935a69a669930d43235c949c8eac97d872575a7c4c7b8d98036fe3aecc74045a9de68c0a9a3ed5baafbf540470c20"
     }
   ],
-  "firma_hibrida": "Ed25519 + ML-DSA-65 FIPS 204 via OpenSSL pkeyutl -rawin",
+  "firma_hibrida": "Solo ML-DSA-65 via pkeyutl -rawin. Ed25519 NO verificable en este repo.",
   "nota_honesta": "MANIFEST cubre solo archivos trackeados. No incluye .github porque esos cambian el check mismo.",
   "firma_real": "Solo ML-DSA-65 via pkeyutl -rawin.",
   "ots_estado": "ROTO ANTERIOR - re-sellar despues de congelar.",
   "guardianes_reales": "5 checks YAML, no IA.",
   "cincuenta_uno": "[PROPUESTA] Etiqueta puesta por el autor. No hay medicion de tokens humanos vs IA. No hay log. No es prueba ante INDAUTOR ni SCJN.",
-  "nota": "MANIFEST = lista de hashes. No prueba autoria. No prueba 51/49. Web corregida a 5 guardianes, sin acta, sin Ed25519 inventado."
+  "nota": "MANIFEST = lista de hashes. No prueba autoria. No prueba 51/49. Web corregida a 5 guardianes, sin acta, sin Ed25519 inventado.",
+  "did": "[ELIMINADO] DID truncado no resuelve"
 }

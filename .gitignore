@@ -19,3 +19,6 @@ keys/*private*.pem
 keys/ed25519-private.pem
 *_private*.pem
 *_private*.key
+*.zip
+sobre*
+sobre-cerrado*
