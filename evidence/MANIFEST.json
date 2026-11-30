@@ -5,11 +5,19 @@
   "archivos": [
     {
       "path": "LICENSE",
-      "sha256": "f3f98d7db0ff4420ca86329172a7f26834b8f436607428226671fd5b7f16ed9a"
+      "sha256": "d475c8a53f88bd7f0a4019caf9d55cc5416b0a13a17760cb4255c29cdfa20e1f"
     },
     {
       "path": "src/verifier.html",
       "sha256": "424276dafde3f357cc4c1b687d49669f9bf6928d7acdbcfb5dfc9ad2d4d705e3"
+    },
+    {
+      "path": "docs/verifier.html",
+      "sha256": "424276dafde3f357cc4c1b687d49669f9bf6928d7acdbcfb5dfc9ad2d4d705e3"
+    },
+    {
+      "path": "docs/index.html",
+      "sha256": "6cafa09bc36e179d4d76c02dafefe5d0a15a12516a077e64a17f863ab8d2412f"
     },
     {
       "path": "scripts/keygen.py",
