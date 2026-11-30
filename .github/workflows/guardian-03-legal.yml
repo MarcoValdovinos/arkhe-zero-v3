@@ -1,0 +1,9 @@
+name: Guardian-03-Legal
+on: [push, pull_request]
+permissions: {contents: read}
+jobs:
+  legal:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: grep -R "ARKHE-ZERO" src tests --include="*.py" --include="*.html" || exit 1; echo "Guardian-03 OK"

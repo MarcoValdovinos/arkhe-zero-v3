@@ -1,0 +1,9 @@
+name: Guardian-02-PQC
+on: [push, pull_request]
+permissions: {contents: read}
+jobs:
+  integrity:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -c "import json,hashlib,pathlib,sys; m=json.load(open('evidence/MANIFEST.json')); bad=[]; [bad.append(a['path']) for a in m.get('archivos',[]) if pathlib.Path(a['path']).exists() and hashlib.sha256(open(a['path'],'rb').read()).hexdigest()!=a['sha256']]; print('BAD',bad); sys.exit(1 if bad else 0)"

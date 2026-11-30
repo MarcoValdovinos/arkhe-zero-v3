@@ -1,0 +1,9 @@
+name: Guardian-01-OpSec
+on: [push, pull_request]
+permissions: {contents: read}
+jobs:
+  opsec:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: grep -R -i -E "ghp_|AKIA[0-9A-Z]{16}|google-analytics|facebook\.net/tr" --exclude-dir=.git . && exit 1 || echo "Guardian-01 OK"
