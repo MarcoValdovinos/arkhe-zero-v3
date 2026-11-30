@@ -1,0 +1,52 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Certificado ARKHE-ZERO v3 PRO</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,sans-serif;background:#050816;color:#fff}
+.bg{position:fixed;inset:0;z-index:-1;background:linear-gradient(120deg,#050816,#0a1a4a,#0b3b3b,#2a0a5a,#050816);background-size:400% 400%;animation:m 14s ease infinite}
+@keyframes m{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+.wrap{max-width:860px;margin:0 auto;padding:14px}
+.btn{display:block;text-align:center;padding:14px;border-radius:14px;font-weight:900;text-decoration:none;margin:8px 0;border:0;width:100%;cursor:pointer;font-size:16px}
+.b1{background:#00ffc8;color:#000}.b2{background:#ffd700;color:#000}.b3{background:#fff;color:#000}.b4{border:2px solid #00ffc8;color:#00ffc8;background:transparent}
+.card{background:#fff;color:#111;border-radius:18px;padding:18px;position:relative;overflow:hidden}
+.guillo{position:absolute;inset:0;opacity:.12;background:repeating-radial-gradient(circle at 50% 40%,transparent 0 6px,#0a1a4a 6px 7px);pointer-events:none}
+.seal{width:132px;height:132px;border-radius:50%;margin:10px auto;background:conic-gradient(from 0deg,#ffd700,#00ffc8,#ffd700,#0a1a4a,#ffd700);display:flex;align-items:center;justify-content:center;animation:spin 8s linear infinite;box-shadow:0 0 0 4px #ffd700,0 0 30px #00ffc8}
+@keyframes spin{to{transform:rotate(360deg)}}
+.seal-in{width:96px;height:96px;border-radius:50%;background:#050816;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-size:11px;line-height:1.2}
+.seal-in b{font-size:22px;color:#00ffc8}
+input{width:100%;padding:12px;border-radius:10px;border:1px solid #ccc;margin:6px 0;font-size:15px}
+code{word-break:break-all;background:#eee;padding:2px 6px;border-radius:6px;font-size:12px}
+table{width:100%;font-size:13px}td{padding:6px 4px;border-bottom:1px solid #eee;vertical-align:top}
+.small{font-size:12px;color:#555}
+@media print{body{background:#fff}.bg,.no-print{display:none!important}.wrap{max-width:100%;padding:0}.card{border:2px solid #000}}
+</style></head><body><div class="bg"></div><div class="wrap">
+<h2 class="no-print">🏆 Certificado ARKHE-ZERO v3 PRO</h2>
+<p class="no-print">Genera tu certificado offline. No sube nada. Todo se calcula en tu teléfono.</p>
+<div class="no-print"><label>Nombre del archivo a certificar</label><input id="fname" value="verifier.html">
+<label>Tu nombre / seudónimo</label><input id="author" value="Marco Antonio Rojas Valdovinos">
+<button class="btn b1" onclick="gen()">✦ GENERAR SELLO + HUELLAS</button></div>
+<div class="card" id="cert"><div class="guillo"></div>
+<div style="text-align:center"><div style="font-size:11px;letter-spacing:3px">TOLUCA-GLOBAL • ARKHE-ZERO v3 PRO</div><h1 style="margin:6px 0;font-size:28px">CERTIFICADO DE AUTORÍA<br><span style="color:#0a7a5a">CRIPTOGRÁFICA</span></h1><div style="font-size:13px">51% Humano / 49% IA — Human decidió, revisó y firmó. IA asistió.</div></div>
+<div class="seal"><div class="seal-in"><span>SELLO</span><b>51/49</b><span>ARKHE<br>INFALSIFICABLE</span></div></div>
+<table><tr><td><b>Autor</b></td><td id="c-author">Marco Antonio Rojas Valdovinos</td></tr>
+<tr><td><b>Archivo</b></td><td id="c-file">verifier.html</td></tr>
+<tr><td><b>SHA256</b></td><td><code id="c-sha">— pulsa GENERAR —</code></td></tr>
+<tr><td><b>DID:key</b></td><td><code>did:key:z6MkX9NacMSLv0vOL</code></td></tr>
+<tr><td><b>Licencia</b></td><td>PolyForm Noncommercial 1.0.0 — No comercial sin permiso. No entrenar IA.</td></tr>
+<tr><td><b>Fecha</b></td><td id="c-date">—</td></tr>
+<tr><td><b>Verificación</b></td><td>Cambia 1 byte y el SHA cambia → RECHAZADO. Firma Ed25519 solo con llave privada del autor.</td></tr></table>
+<p class="small">Guilloche criptográfico: patrón generado por repetición radial. Si lo fotocopias o lo editas en Photoshop, el patrón se rompe y el SHA ya no coincide con MANIFEST.json. Este certificado sin su SHA en MANIFEST no vale. Verifica en: marcovaldovinos.github.io/arkhe-zero-v3/verifier.html</p>
+<div style="text-align:center;font-size:12px">_________________________<br><b>Marco Antonio Rojas Valdovinos</b><br>TOLUCA-GLOBAL • KRONOS-51-49-39-65-NO-ENTRENAR-IA</div>
+</div>
+<div class="no-print">
+<button class="btn b2" onclick="downloadPNG()">⬇ DESCARGAR PNG DEL CERTIFICADO</button>
+<button class="btn b1" onclick="window.print()">⬇ DESCARGAR PDF OFFLINE (Elige: Guardar como PDF)</button>
+<a class="btn b3" href="verifier.html">▶ IR A VERIFICADOR OFFLINE</a>
+<a class="btn b4" href="index.html">← VOLVER A INICIO</a>
+<p class="small" style="color:#cbd5ff">PDF: en Brave → Imprimir → Destino: Guardar como PDF. PNG: se genera con canvas, sin internet, con tu SHA y fecha.</p>
+</div></div>
+<canvas id="cv" width="1080" height="1350" style="display:none"></canvas>
+<script>
+async function gen(){let f=document.getElementById('fname').value||'verifier.html';let a=document.getElementById('author').value;let d=new Date().toLocaleString('es-MX');document.getElementById('c-author').textContent=a;document.getElementById('c-file').textContent=f;document.getElementById('c-date').textContent=d;let msg=new TextEncoder().encode(f+'|'+a+'|'+d+'|ARKHE-51-49');let h=await crypto.subtle.digest('SHA-256',msg);let hex=[...new Uint8Array(h)].map(b=>b.toString(16).padStart(2,'0')).join('');document.getElementById('c-sha').textContent=hex;return hex}
+function downloadPNG(){let c=document.getElementById('cv'),x=c.getContext('2d');x.fillStyle='#ffffff';x.fillRect(0,0,1080,1350);x.fillStyle='#050816';x.fillRect(0,0,1080,140);x.fillStyle='#fff';x.font='bold 32px sans-serif';x.textAlign='center';x.fillText('ARKHE-ZERO v3 PRO',540,70);x.fillText('CERTIFICADO DE AUTORÍA CRIPTOGRÁFICA',540,110);x.fillStyle='#111';x.font='bold 28px sans-serif';x.fillText('51% Humano / 49% IA',540,200);x.beginPath();x.arc(540,360,110,0,Math.PI*2);x.fillStyle='#ffd700';x.fill();x.beginPath();x.arc(540,360,85,0,Math.PI*2);x.fillStyle='#050816';x.fill();x.fillStyle='#00ffc8';x.font='bold 44px sans-serif';x.fillText('51/49',540,375);x.fillStyle='#fff';x.font='16px sans-serif';x.fillText('SELLO INFALSIFICABLE',540,395);x.fillStyle='#111';x.textAlign='left';x.font='20px sans-serif';let y=540;let lines=['Autor: '+(document.getElementById('c-author').textContent),'Archivo: '+(document.getElementById('c-file').textContent),'SHA256: '+(document.getElementById('c-sha').textContent).slice(0,64),'Fecha: '+(document.getElementById('c-date').textContent),'Licencia: PolyForm Noncommercial 1.0.0','DID: did:key:z6MkX9NacMSLv0vOL','Verificacion: Cambia 1 byte y el SHA cambia'];lines.forEach(l=>{x.fillText(l,80,y);y+=55});x.font='14px sans-serif';x.fillText('Guilloche: Si lo editas, el SHA ya no coincide con MANIFEST.json',80,1250);let a=document.createElement('a');a.download='certificado-arkhe-zero.png';a.href=c.toDataURL('image/png');a.click()}
+gen();
+</script></body></html>

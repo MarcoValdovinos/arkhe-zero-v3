@@ -17,7 +17,11 @@
     },
     {
       "path": "docs/index.html",
-      "sha256": "7555919f563688d2cc1ba3d8bdfd05a83e569dca2b201fd75e69be3d9a1bb95e"
+      "sha256": "411dba826d4e5aced6bfc4a6dca4f9105ad6259ceff0de492c4b7ae99759e8f3"
+    },
+    {
+      "path": "docs/certificado.html",
+      "sha256": "a6d58245d1fd468002433555afd4b3fafcc0dc5e9d1681578af68ab448378c86"
     },
     {
       "path": "scripts/keygen.py",
