@@ -17,14 +17,6 @@
     {
       "path": "tests/test_pro.py",
       "sha256": "7c98d4e6bb82cb16f21d31ce0a6ce0690436bc6d5ca97764505e9086739dca4d"
-    },
-    {
-      "path": "tests/__pycache__/test_tamper.cpython-314-pytest-9.1.1.pyc",
-      "sha256": "fc3b45f98f9a9c950c688fbc61afa278d10ddd44e2118353a9fadd256e6a4aa8"
-    },
-    {
-      "path": "tests/__pycache__/test_pro.cpython-314-pytest-9.1.1.pyc",
-      "sha256": "0a149a8959206124c66faec4b521c57117d94dae023ce4cad2f7db1fd214cc38"
     }
   ]
 }
