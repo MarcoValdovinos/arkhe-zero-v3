@@ -69,5 +69,5 @@
       "sha512": "05c6453b5051438a68a3324a2aa483530a107673dfde20dc88623f5d49a09c682884a1e9b01d68926bef60dfec45bc2cfb9e7513ac64fb8cc985fc44b48ef4ae"
     }
   ],
-  "firma_hibrida": "Ed25519 + ML-DSA-65 FIPS 204 via OpenSSL 3.6.5"
+  "firma_hibrida": "Ed25519 + ML-DSA-65 FIPS 204 via OpenSSL pkeyutl -rawin"
 }

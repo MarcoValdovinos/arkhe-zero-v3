@@ -9,9 +9,13 @@ __pycache__/
 *.tmp
 07-LLAVES/
 *.key
-*.pem
 *_private*
 pq_*_private*
 # Excepcion ARKHE: publica ML-DSA si se sube, privada nunca
 !evidence/ml-dsa-65-public.pem
 !evidence/*.pem
+# Solo privadas, nunca publicas
+keys/*private*.pem
+keys/ed25519-private.pem
+*_private*.pem
+*_private*.key
