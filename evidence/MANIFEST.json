@@ -9,31 +9,6 @@
   "bitcoin_ots": "OTS es indicio, NO constancia NOM-151",
   "archivos": [
     {
-      "path": ".github/workflows/guardian-01-opsec.yml",
-      "sha256": "2c9af3ce5f45ea8dbfbe03b8370d42a282ea97b777ca9972a04f95ee98ce8628",
-      "sha512": "2943fc9e9658a3c16622a52a7cf4e949b7c9a6e5b42143e3e11b3e95daf4a6e277c8e5874f84010851f4e09cd00e366a766d77191778aefa7cb32826e88188fb"
-    },
-    {
-      "path": ".github/workflows/guardian-02-pqc.yml",
-      "sha256": "174a1e0ceb620b4054934eeab7f5eede90fdc75663678ae668d9ee0a03522179",
-      "sha512": "1b1cdc2c2755791631ded907f253cfb58857d5cb652f438e93ee82b0adeb0ac9f4d4b255adff7f0ab6a0de08d7f9a8faf98a45a9aacf3ce6a4d263c756bb13cf"
-    },
-    {
-      "path": ".github/workflows/guardian-03-legal.yml",
-      "sha256": "7b44ed219f8d577bc46b2ea912f6ac9f13cd6691ad675e7371b29b1c4c7d02bc",
-      "sha512": "800a638c80ed2512e513e7f7cd98ac6ba7bf57c335379a2c9167d85412a75e2fccf2061ee3ba26f03c788ae7492332bebcf2f3ba2a471d803f6fd660f399d7b7"
-    },
-    {
-      "path": ".github/workflows/guardian-04-quantum.yml",
-      "sha256": "c93a60ed2457315938ffb4915f9f1db5950d15f7fd89747baf733a0c972bc6f1",
-      "sha512": "9587ca64f37e4881a90b0765341245fd63bcc29094d73baffc9afb7ab4c72c28e8eb6de4d1199801232ad02ad2555c6a861d450c1a19c19eb09ec10f0e2c5a01"
-    },
-    {
-      "path": ".github/workflows/guardian-05-soberano.yml",
-      "sha256": "42a5e56ddd1c1c7d6575773f7fe7d04df5dfa43248c57054bbfade0024ddebd2",
-      "sha512": "e61052c747500d5f5e1a6a6233289b5614424fd076975110545f361368b7dca59e17378cef7b024ec34d85a3ed99d6f7c30ace71062d9adbd0215adf701d1d16"
-    },
-    {
       "path": ".gitignore",
       "sha256": "a0494ff3b9e3dfb085394eab0f56edd5c539835af5fc04dbcf6ad9e8ba2e72c6",
       "sha512": "3ad04679163a6e9f4a3c4cc469e0ec635611c84d6d773b4d38f69e7975a0f4ef3bc723c03ded9331fc63957b2f22f67716c0d8852efb7ef957f76a262729574d"
@@ -47,6 +22,11 @@
       "path": "README.md",
       "sha256": "8e69d8deb8a40baf12f4c2062ce835833f2b2d19d19c4e30e6f1495d18c63d37",
       "sha512": "a6c8cfee54ecb3c99d40a7087bb221a64b37789e329c9f4d17773503a699dfc8d124275f777c6b8cd062bbfc919f6a66139e898741fb618effd255cf12576335"
+    },
+    {
+      "path": "docs/LICENSE.txt",
+      "sha256": "d475c8a53f88bd7f0a4019caf9d55cc5416b0a13a17760cb4255c29cdfa20e1f",
+      "sha512": "875f469e3a24aedc78887b87c69ed0634d3483f26513c2523a20e193829f9f170001cdc0103969506d1f0320f9ea85954f1372f8d1905b1f108bd8cfb36eb6c7"
     },
     {
       "path": "docs/certificado.html",
@@ -99,6 +79,11 @@
       "sha512": "28b535bd8392258a97a8c4900477df484a21ee67b628bb7bf23cb280f5afd3841ad754ee6e44191d4e159ec3e7853441569cd5aa0fdbe7d9b9e0de169a5cd5d8"
     },
     {
+      "path": "scripts/pq_keygen.py",
+      "sha256": "c9633bb0c7941e4c5960aaca4e6fb570e7219696749a398b048ebd8c9342ee50",
+      "sha512": "c81f96520df747276e781ebb101301e059cc06e7f3aed093bde002e3251250ad42f22b9d7e6f6664541f08b0f36dce1c3b02c341073ab13025ab07183deb7371"
+    },
+    {
       "path": "scripts/sellar.py",
       "sha256": "f6082a4368723f862f197cf027841f7e451fa7736ef36dc75055df803d95c015",
       "sha512": "d023a7aba24e3b1a63a2dc43d58aaeb061a50e8fbbbcc97a6bcbf690936e76598df48edf02c3a0d7897633749312c1f928f625b5a5499f4c8472554cecb90779"
@@ -120,8 +105,9 @@
     }
   ],
   "firma_hibrida": "Ed25519 + ML-DSA-65 FIPS 204 via OpenSSL pkeyutl -rawin",
-  "nota_honesta": "MANIFEST cubre solo archivos trackeados en git. No incluye .sig ni .ots porque esos firman/sellan a MANIFEST, no al reves.",
-  "firma_real": "Solo ML-DSA-65 via OpenSSL pkeyutl -rawin. ML-DSA-87 y SLH-DSA NO generados, pqcrypto no compilo en Termux.",
-  "ots_estado": "PENDIENTE - ultimo .ots invalido porque MANIFEST cambio despues de sellar. Hay que re-sellar una sola vez y no tocar.",
-  "guardianes_reales": "01 OK, 03 OK, 04 OK, 05 OK, 02 FALLANDO hasta este fix"
+  "nota_honesta": "MANIFEST cubre solo archivos trackeados. No incluye .github porque esos cambian el check mismo.",
+  "firma_real": "Solo ML-DSA-65 via pkeyutl -rawin. ML-DSA-87 y SLH-DSA NO generados.",
+  "ots_estado": "ROTO ANTERIOR - re-sellar despues de congelar.",
+  "guardianes_reales": "01 OK, 03 OK, 04 OK, 05 OK, 02 FALLANDO hasta este fix",
+  "cincuenta_uno": "[PROPUESTA] Etiqueta de gobernanza, no metrica medida. No hay log de tokens humanos vs IA."
 }

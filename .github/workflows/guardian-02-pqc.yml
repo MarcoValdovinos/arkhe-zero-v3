@@ -8,5 +8,5 @@ jobs:
       - uses: actions/checkout@v4
       - name: Verificar SHA vs MANIFEST
         run: python3 -c "import json,hashlib,pathlib,sys; m=json.load(open('evidence/MANIFEST.json')); bad=[a['path'] for a in m.get('archivos',[]) if pathlib.Path(a['path']).exists() and hashlib.sha256(open(a['path'],'rb').read()).hexdigest()!=a['sha256']]; print('BAD',bad); sys.exit(1 if bad else 0)"
-      - name: Verificar ML-DSA-65 con pkeyutl
+      - name: Verificar ML-DSA-65
         run: openssl pkeyutl -verify -rawin -pubin -inkey evidence/ml-dsa-65-public.pem -in evidence/MANIFEST.json -sigfile evidence/MANIFEST.json.mldsa65.sig

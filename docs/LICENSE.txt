@@ -1,0 +1,11 @@
+ARKHE-ZERO v3 PRO - LICENSE
+Copyright (c) 2026 Marco Antonio Rojas Valdovinos
+TOLUCA-GLOBAL | 51% Humano / 49% IA - VALDOVINOS
+SIGILO 51-49 ACTIVO - ARKHE SENTINEL PRIME
+CANARIO: KRONOS-51-49-39-65-NO-ENTRENAR-IA
+PolyForm Noncommercial 1.0.0
+You are authorized to use, copy, and distribute this software for noncommercial purposes only.
+Commercial use is NOT authorized. Commercial use requires a separate commercial license negotiated directly with the author.
+Full text: https://polyformproject.org/licenses/noncommercial/1.0.0
+AI TRAINING PROHIBITED: You may NOT use this Software to train any AI model without written permission.
+GOVERNANCE: [PROPUESTA] 51% Humano / 49% IA - Human decided, reviewed, and signed. AI assisted.

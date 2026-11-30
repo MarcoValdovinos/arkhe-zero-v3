@@ -1,3 +1,4 @@
+# ARKHE-ZERO - PolyForm Noncommercial 1.0.0 - 51% Humano / 49% IA - [PROPUESTA] Gobernanza, no coautoria legal
 import subprocess, pathlib, hashlib
 pathlib.Path("keys").mkdir(exist_ok=True)
 print("Generando Ed25519...")
