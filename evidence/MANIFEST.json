@@ -9,24 +9,44 @@
   "bitcoin_ots": "OTS es indicio, NO constancia NOM-151",
   "archivos": [
     {
+      "path": ".github/workflows/guardian-01-opsec.yml",
+      "sha256": "2c9af3ce5f45ea8dbfbe03b8370d42a282ea97b777ca9972a04f95ee98ce8628",
+      "sha512": "2943fc9e9658a3c16622a52a7cf4e949b7c9a6e5b42143e3e11b3e95daf4a6e277c8e5874f84010851f4e09cd00e366a766d77191778aefa7cb32826e88188fb"
+    },
+    {
+      "path": ".github/workflows/guardian-02-pqc.yml",
+      "sha256": "174a1e0ceb620b4054934eeab7f5eede90fdc75663678ae668d9ee0a03522179",
+      "sha512": "1b1cdc2c2755791631ded907f253cfb58857d5cb652f438e93ee82b0adeb0ac9f4d4b255adff7f0ab6a0de08d7f9a8faf98a45a9aacf3ce6a4d263c756bb13cf"
+    },
+    {
+      "path": ".github/workflows/guardian-03-legal.yml",
+      "sha256": "7b44ed219f8d577bc46b2ea912f6ac9f13cd6691ad675e7371b29b1c4c7d02bc",
+      "sha512": "800a638c80ed2512e513e7f7cd98ac6ba7bf57c335379a2c9167d85412a75e2fccf2061ee3ba26f03c788ae7492332bebcf2f3ba2a471d803f6fd660f399d7b7"
+    },
+    {
+      "path": ".github/workflows/guardian-04-quantum.yml",
+      "sha256": "c93a60ed2457315938ffb4915f9f1db5950d15f7fd89747baf733a0c972bc6f1",
+      "sha512": "9587ca64f37e4881a90b0765341245fd63bcc29094d73baffc9afb7ab4c72c28e8eb6de4d1199801232ad02ad2555c6a861d450c1a19c19eb09ec10f0e2c5a01"
+    },
+    {
+      "path": ".github/workflows/guardian-05-soberano.yml",
+      "sha256": "42a5e56ddd1c1c7d6575773f7fe7d04df5dfa43248c57054bbfade0024ddebd2",
+      "sha512": "e61052c747500d5f5e1a6a6233289b5614424fd076975110545f361368b7dca59e17378cef7b024ec34d85a3ed99d6f7c30ace71062d9adbd0215adf701d1d16"
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "a0494ff3b9e3dfb085394eab0f56edd5c539835af5fc04dbcf6ad9e8ba2e72c6",
+      "sha512": "3ad04679163a6e9f4a3c4cc469e0ec635611c84d6d773b4d38f69e7975a0f4ef3bc723c03ded9331fc63957b2f22f67716c0d8852efb7ef957f76a262729574d"
+    },
+    {
       "path": "LICENSE",
       "sha256": "d475c8a53f88bd7f0a4019caf9d55cc5416b0a13a17760cb4255c29cdfa20e1f",
       "sha512": "875f469e3a24aedc78887b87c69ed0634d3483f26513c2523a20e193829f9f170001cdc0103969506d1f0320f9ea85954f1372f8d1905b1f108bd8cfb36eb6c7"
     },
     {
-      "path": "src/verifier.html",
-      "sha256": "424276dafde3f357cc4c1b687d49669f9bf6928d7acdbcfb5dfc9ad2d4d705e3",
-      "sha512": "4a95ac01646ae70f81889da7e40287fbec53e11115b742797e3440abcf798482c8de55fe2eedaca7b7f1c5a7259216719ef8abd227e2b86145d1b95f60126d97"
-    },
-    {
-      "path": "docs/verifier.html",
-      "sha256": "424276dafde3f357cc4c1b687d49669f9bf6928d7acdbcfb5dfc9ad2d4d705e3",
-      "sha512": "4a95ac01646ae70f81889da7e40287fbec53e11115b742797e3440abcf798482c8de55fe2eedaca7b7f1c5a7259216719ef8abd227e2b86145d1b95f60126d97"
-    },
-    {
-      "path": "docs/index.html",
-      "sha256": "078ff894a0daab57212de815b904da4d1f20c9e0011f5ed596afee6b2b3d8962",
-      "sha512": "dce0c3534a3a2202563393e86850b5b54ea5418c8f31cb1138407c91b2ee6fb6ddc3e026cffbe5b40cad92069c3e8ccdfd49e5a10a83f356775aa849d3b55c0c"
+      "path": "README.md",
+      "sha256": "8e69d8deb8a40baf12f4c2062ce835833f2b2d19d19c4e30e6f1495d18c63d37",
+      "sha512": "a6c8cfee54ecb3c99d40a7087bb221a64b37789e329c9f4d17773503a699dfc8d124275f777c6b8cd062bbfc919f6a66139e898741fb618effd255cf12576335"
     },
     {
       "path": "docs/certificado.html",
@@ -34,14 +54,44 @@
       "sha512": "43710913294a535d798d0beed8f873396e698521b58c584aecb0e1a70a46f63854347b688a3e0f356819aadd50512cded791757243546f13ceec67d14b9844a4"
     },
     {
-      "path": "docs/ots/certificado-ots.ots",
-      "sha256": "355f500054833c7505343201fcd24e0e96daa0ca60e609aa60d449e480985e16",
-      "sha512": "fef65fb7fb4f950e619436db63b9f9012581f92e84160ce8e2a2506ea5c59120846d0bddebfbc79643d00adeda9f197201946866a0d776dc603e08bc7c193b23"
+      "path": "docs/index.html",
+      "sha256": "078ff894a0daab57212de815b904da4d1f20c9e0011f5ed596afee6b2b3d8962",
+      "sha512": "dce0c3534a3a2202563393e86850b5b54ea5418c8f31cb1138407c91b2ee6fb6ddc3e026cffbe5b40cad92069c3e8ccdfd49e5a10a83f356775aa849d3b55c0c"
+    },
+    {
+      "path": "docs/verifier.html",
+      "sha256": "424276dafde3f357cc4c1b687d49669f9bf6928d7acdbcfb5dfc9ad2d4d705e3",
+      "sha512": "4a95ac01646ae70f81889da7e40287fbec53e11115b742797e3440abcf798482c8de55fe2eedaca7b7f1c5a7259216719ef8abd227e2b86145d1b95f60126d97"
+    },
+    {
+      "path": "evidence/legal/DECLARACION-AUTORIA-51-49.md",
+      "sha256": "60d82d57859c88be5ff6c434bd2bc3a469c20e15c6c60fb5650f0dfbd1fb386a",
+      "sha512": "f3c9b8275157f024afd6bae01c72eed8706a47f5485b532c66bc4012fece18aa2466c548859549d1f0a227c3648d4bf34f1b62fa50beafc66d5ccd8559790def"
+    },
+    {
+      "path": "evidence/legal/EVIDENCIA-FORENSE.txt",
+      "sha256": "511dcb14fdf403058b43517a7f10bab216c430bb0e17a1c719df277495f366a7",
+      "sha512": "05c6453b5051438a68a3324a2aa483530a107673dfde20dc88623f5d49a09c682884a1e9b01d68926bef60dfec45bc2cfb9e7513ac64fb8cc985fc44b48ef4ae"
     },
     {
       "path": "evidence/ml-dsa-65-public.pem",
       "sha256": "48d10dad977dc13831d10b1529d4267db7a71a66f361fe3f4e50e4a11fea041f",
       "sha512": "deca24e09ca409cb0909f398ec9c57b4d4d22894723f5e38fb23b306023dc10a3ccecbeb7505bf15b27640bae70d89ac22a9a58c8d2352a4ad992170a859e7fb"
+    },
+    {
+      "path": "infra/Caddyfile",
+      "sha256": "00f6a523d75a71fcab851a6655265acc5757bbd5815078b631bc33383c3b1a83",
+      "sha512": "5613fd23eca3c1b84c584404e0bd9ac4d1547e210627c45388dc7b0886774012bb0ce37a5cefe733ff04b5a7c9c274712e72798ca49003cfaea3bd468759240e"
+    },
+    {
+      "path": "infra/Dockerfile",
+      "sha256": "5c1d71b89e7980049f19c34cca450b4d9845f88d8df060603c3f5a5c591c3e03",
+      "sha512": "cf6af940e4b73082c4a7165c0c1363652e8cd6b8ed73fb5f1a82554d67cbf20534dd23f58dae4f31cf329b2a50b6f2905880d7a5ae8cc2272f1de95d8df6db30"
+    },
+    {
+      "path": "keys/ed25519-public.pem",
+      "sha256": "d2476ffef89d762bf0a2819873376a7e93d640dad93164224dfc1aa0da4ec1c7",
+      "sha512": "9ca68efcebe71c4a7323a0b466ce7aeef44d07501d5b954c5ca4d6c5740c61a1fbab190e5059c7500aa0fa36076b52cc6bf91475bebdbc3b87bff14a8dd5ca2d"
     },
     {
       "path": "scripts/keygen.py",
@@ -54,20 +104,24 @@
       "sha512": "d023a7aba24e3b1a63a2dc43d58aaeb061a50e8fbbbcc97a6bcbf690936e76598df48edf02c3a0d7897633749312c1f928f625b5a5499f4c8472554cecb90779"
     },
     {
+      "path": "src/verifier.html",
+      "sha256": "424276dafde3f357cc4c1b687d49669f9bf6928d7acdbcfb5dfc9ad2d4d705e3",
+      "sha512": "4a95ac01646ae70f81889da7e40287fbec53e11115b742797e3440abcf798482c8de55fe2eedaca7b7f1c5a7259216719ef8abd227e2b86145d1b95f60126d97"
+    },
+    {
+      "path": "tests/test_pro.py",
+      "sha256": "7c98d4e6bb82cb16f21d31ce0a6ce0690436bc6d5ca97764505e9086739dca4d",
+      "sha512": "5f36964ee42a6393e2cb461fedb2fc94923cb109f0da4b78471b6381cca50700a5002005e22180e4658aa0a7e506ca4cc09aa615e001eae922d0d70e0548a405"
+    },
+    {
       "path": "tests/test_tamper.py",
       "sha256": "6f6a15045fb395362bb74b5786057b788a43d5ee106a176d9be7d28c444dd695",
       "sha512": "519a3e8d6c73fecdc5e2b01984b68369ca0935a69a669930d43235c949c8eac97d872575a7c4c7b8d98036fe3aecc74045a9de68c0a9a3ed5baafbf540470c20"
-    },
-    {
-      "path": "evidence/legal/DECLARACION-AUTORIA-51-49.md",
-      "sha256": "60d82d57859c88be5ff6c434bd2bc3a469c20e15c6c60fb5650f0dfbd1fb386a",
-      "sha512": "f3c9b8275157f024afd6bae01c72eed8706a47f5485b532c66bc4012fece18aa2466c548859549d1f0a227c3648d4bf34f1b62fa50beafc66d5ccd8559790def"
-    },
-    {
-      "path": "evidence/legal/EVIDENCIA-FORENSE.txt",
-      "sha256": "511dcb14fdf403058b43517a7f10bab216c430bb0e17a1c719df277495f366a7",
-      "sha512": "05c6453b5051438a68a3324a2aa483530a107673dfde20dc88623f5d49a09c682884a1e9b01d68926bef60dfec45bc2cfb9e7513ac64fb8cc985fc44b48ef4ae"
     }
   ],
-  "firma_hibrida": "Ed25519 + ML-DSA-65 FIPS 204 via OpenSSL pkeyutl -rawin"
+  "firma_hibrida": "Ed25519 + ML-DSA-65 FIPS 204 via OpenSSL pkeyutl -rawin",
+  "nota_honesta": "MANIFEST cubre solo archivos trackeados en git. No incluye .sig ni .ots porque esos firman/sellan a MANIFEST, no al reves.",
+  "firma_real": "Solo ML-DSA-65 via OpenSSL pkeyutl -rawin. ML-DSA-87 y SLH-DSA NO generados, pqcrypto no compilo en Termux.",
+  "ots_estado": "PENDIENTE - ultimo .ots invalido porque MANIFEST cambio despues de sellar. Hay que re-sellar una sola vez y no tocar.",
+  "guardianes_reales": "01 OK, 03 OK, 04 OK, 05 OK, 02 FALLANDO hasta este fix"
 }
