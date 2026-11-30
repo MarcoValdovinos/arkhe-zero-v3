@@ -30,8 +30,8 @@
     },
     {
       "path": "docs/certificado.html",
-      "sha256": "caa9244e0b6dd5daf74e4389ee0509deb69f0fa25e018f3849403a1c4468f755",
-      "sha512": "43710913294a535d798d0beed8f873396e698521b58c584aecb0e1a70a46f63854347b688a3e0f356819aadd50512cded791757243546f13ceec67d14b9844a4"
+      "sha256": "ba5beec70099185beaeeaf2e71950e9e43aacc969852a5ac8b81225675262ffb",
+      "sha512": "0334052a6b30f7fd40be0df1231f747d482b136a12efb21aa3efa7c459809c5bd18647683dda9866684324196cdcbd6aae24d7d01e1d03da4d728de80081a827"
     },
     {
       "path": "docs/index.html",
@@ -109,5 +109,5 @@
   "firma_real": "Solo ML-DSA-65 via pkeyutl -rawin. ML-DSA-87 y SLH-DSA NO generados.",
   "ots_estado": "ROTO ANTERIOR - re-sellar despues de congelar.",
   "guardianes_reales": "01 OK, 03 OK, 04 OK, 05 OK, 02 FALLANDO hasta este fix",
-  "cincuenta_uno": "[PROPUESTA] Etiqueta de gobernanza, no metrica medida. No hay log de tokens humanos vs IA."
+  "cincuenta_uno": "[PROPUESTA] Etiqueta puesta por el autor. No hay medicion de tokens humanos vs IA. No hay log. No es prueba ante INDAUTOR ni SCJN."
 }

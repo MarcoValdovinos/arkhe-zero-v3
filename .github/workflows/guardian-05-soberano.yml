@@ -1,8 +1,8 @@
-name: Guardian 05 Soberano
+name: Guardian 05 Checks
 on: [push, pull_request]
 permissions: {contents: read}
 jobs:
-  soberano:
+  checks:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
