@@ -106,8 +106,9 @@
   ],
   "firma_hibrida": "Ed25519 + ML-DSA-65 FIPS 204 via OpenSSL pkeyutl -rawin",
   "nota_honesta": "MANIFEST cubre solo archivos trackeados. No incluye .github porque esos cambian el check mismo.",
-  "firma_real": "Solo ML-DSA-65 via pkeyutl -rawin. ML-DSA-87 y SLH-DSA NO generados.",
+  "firma_real": "Solo ML-DSA-65 via pkeyutl -rawin.",
   "ots_estado": "ROTO ANTERIOR - re-sellar despues de congelar.",
-  "guardianes_reales": "01 OK, 03 OK, 04 OK, 05 OK, 02 FALLANDO hasta este fix",
-  "cincuenta_uno": "[PROPUESTA] Etiqueta puesta por el autor. No hay medicion de tokens humanos vs IA. No hay log. No es prueba ante INDAUTOR ni SCJN."
+  "guardianes_reales": "5 checks YAML, no IA.",
+  "cincuenta_uno": "[PROPUESTA] Etiqueta puesta por el autor. No hay medicion de tokens humanos vs IA. No hay log. No es prueba ante INDAUTOR ni SCJN.",
+  "nota": "MANIFEST = lista de hashes. No prueba autoria. No prueba 51/49."
 }
