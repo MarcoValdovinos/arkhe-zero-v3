@@ -1,0 +1,15 @@
+EVIDENCIA FORENSE - ARKHE-ZERO v3 PRO
+Autor: Marco Antonio Rojas Valdovinos - TOLUCA-GLOBAL
+Gobernanza: 51% Humano / 49% IA
+Licencia: PolyForm Noncommercial 1.0.0
+d475c8a53f88bd7f0a4019caf9d55cc5416b0a13a17760cb4255c29cdfa20e1f  LICENSE
+411dba826d4e5aced6bfc4a6dca4f9105ad6259ceff0de492c4b7ae99759e8f3  docs/index.html
+8eb9a6c3fb771752259102e5edf76a719b98f77539787b63b12304fc1b7c2ef4  docs/certificado.html
+424276dafde3f357cc4c1b687d49669f9bf6928d7acdbcfb5dfc9ad2d4d705e3  docs/verifier.html
+424276dafde3f357cc4c1b687d49669f9bf6928d7acdbcfb5dfc9ad2d4d705e3  src/verifier.html
+203eb1a410fde7d75dec34e1cec8ab46f4809a5e712951cc36f31ef6e7cf673d  evidence/MANIFEST.json
+---
+DID:key: did:key:z6MkX9NacMSLv0vOL
+Firma Hibrida: Ed25519 + ML-DSA-65 Dilithium NIST PQC
+Bitcoin OTS: docs/ots/certificado-ots.ots - verificar con: ots verify certificado-ots.ots
+Guardianes: 01 OpSec, 02 Integridad, 03 Legal, 04 Quantum
