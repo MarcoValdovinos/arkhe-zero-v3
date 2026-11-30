@@ -1,0 +1,10 @@
+name: Guardian 05 Soberano
+on: [push, pull_request]
+permissions: {contents: read}
+jobs:
+  soberano:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: test -f evidence/MANIFEST.json || (echo "FALTA MANIFEST" && exit 1)
+      - run: python3 -c "import json; m=json.load(open('evidence/MANIFEST.json')); assert 'Berna' in m.get('normas',''); assert all('sha512' in f for f in m['archivos'][:5]); print('GUARDIAN 05 PASS')"
