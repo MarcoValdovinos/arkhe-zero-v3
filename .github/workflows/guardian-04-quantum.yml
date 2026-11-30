@@ -1,0 +1,10 @@
+name: Guardian 04 Quantum
+on: [push, pull_request]
+permissions: {contents: read}
+jobs:
+  quantum:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: test -f evidence/ml-dsa-65-public.pem || (echo "FALTA PUBLICA ML-DSA" && exit 1)
+      - run: openssl dgst -verify evidence/ml-dsa-65-public.pem -signature evidence/MANIFEST.json.mldsa65.sig evidence/MANIFEST.json && echo "GUARDIAN 04 PASS - ML-DSA OK"

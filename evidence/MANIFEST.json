@@ -4,59 +4,19 @@
   "gobernanza": "[PROPUESTA] 51% Humano / 49% IA - gobernanza algoritmica, no coautoria legal",
   "licencia_codigo": "PolyForm Noncommercial 1.0.0",
   "licencia_docs": "CC BY-NC-ND 4.0",
-  "normas": "Berna + WCT Art.4 + TRIPS + UNCITRAL MLEC/MLES + eIDAS 910/2014 + 2024/1183 + NIST FIPS 204/205",
+  "normas": "Berna + WCT Art.4 + TRIPS + UNCITRAL MLEC/MLES + eIDAS 910/2014 + 2024/1183 + NIST FIPS 204",
   "hashing": "SHA256 + SHA512",
-  "bitcoin_ots": "[SIN VERIFICAR] OTS es indicio, NO constancia NOM-151",
+  "bitcoin_ots": "OTS es indicio, NO constancia NOM-151",
   "archivos": [
-    {
-      "path": ".github/workflows/guardian-01-opsec.yml",
-      "sha256": "2c9af3ce5f45ea8dbfbe03b8370d42a282ea97b777ca9972a04f95ee98ce8628",
-      "sha512": "2943fc9e9658a3c16622a52a7cf4e949b7c9a6e5b42143e3e11b3e95daf4a6e277c8e5874f84010851f4e09cd00e366a766d77191778aefa7cb32826e88188fb"
-    },
-    {
-      "path": ".github/workflows/guardian-02-pqc.yml",
-      "sha256": "e54d601ad69c8d2db00964a04c3d103eeb2958323766bc0ce1f0833034dda4d1",
-      "sha512": "85fc58014ade3ac3eebaa28f32160f246c9ef94d32847d93c40e241884bd0dd5e6f67b606e8e8400a364f62307dd0993080ba2d8ded455ae38bdbe032d68049d"
-    },
-    {
-      "path": ".github/workflows/guardian-03-legal.yml",
-      "sha256": "7b44ed219f8d577bc46b2ea912f6ac9f13cd6691ad675e7371b29b1c4c7d02bc",
-      "sha512": "800a638c80ed2512e513e7f7cd98ac6ba7bf57c335379a2c9167d85412a75e2fccf2061ee3ba26f03c788ae7492332bebcf2f3ba2a471d803f6fd660f399d7b7"
-    },
-    {
-      "path": ".github/workflows/guardian-04-quantum.yml",
-      "sha256": "2c87f7b4634bd2a923c3b6d7e0b16ab2e521ca8dc66d5a71cc2814a8515a9d00",
-      "sha512": "166bf6bf0e035e53d42085b7da302e27c2627ee82073d96a4ed5b7232383f24f7757fbdcdf4275cb2087362d24673e903a4b179131dd2e585c6bbe4e7c78e55c"
-    },
-    {
-      "path": ".gitignore",
-      "sha256": "f6ff8c43fa337b1c5e9300d82e10494500b05fc59da2e1061feb7a070ac832f1",
-      "sha512": "2f067bf1277818f049ae322fe9b522679747b80a246dd9fb022fe1440485d34807928a1b2d7620e2c13e6dbe4b8544a0b9abb45a48960d162c3300d653e66312"
-    },
     {
       "path": "LICENSE",
       "sha256": "d475c8a53f88bd7f0a4019caf9d55cc5416b0a13a17760cb4255c29cdfa20e1f",
       "sha512": "875f469e3a24aedc78887b87c69ed0634d3483f26513c2523a20e193829f9f170001cdc0103969506d1f0320f9ea85954f1372f8d1905b1f108bd8cfb36eb6c7"
     },
     {
-      "path": "README.md",
-      "sha256": "8e69d8deb8a40baf12f4c2062ce835833f2b2d19d19c4e30e6f1495d18c63d37",
-      "sha512": "a6c8cfee54ecb3c99d40a7087bb221a64b37789e329c9f4d17773503a699dfc8d124275f777c6b8cd062bbfc919f6a66139e898741fb618effd255cf12576335"
-    },
-    {
-      "path": "docs/LICENSE.txt",
-      "sha256": "d475c8a53f88bd7f0a4019caf9d55cc5416b0a13a17760cb4255c29cdfa20e1f",
-      "sha512": "875f469e3a24aedc78887b87c69ed0634d3483f26513c2523a20e193829f9f170001cdc0103969506d1f0320f9ea85954f1372f8d1905b1f108bd8cfb36eb6c7"
-    },
-    {
-      "path": "docs/certificado.html",
-      "sha256": "8eb9a6c3fb771752259102e5edf76a719b98f77539787b63b12304fc1b7c2ef4",
-      "sha512": "b079c609df2bc7d206fb9c83bc0bdf44af86270d957cf2d982b1b630c6fcdadc6aad61e8feb3accd8668174234d428a08328e2252bba1f83f9f00e3c1cc93b47"
-    },
-    {
-      "path": "docs/index.html",
-      "sha256": "078ff894a0daab57212de815b904da4d1f20c9e0011f5ed596afee6b2b3d8962",
-      "sha512": "dce0c3534a3a2202563393e86850b5b54ea5418c8f31cb1138407c91b2ee6fb6ddc3e026cffbe5b40cad92069c3e8ccdfd49e5a10a83f356775aa849d3b55c0c"
+      "path": "src/verifier.html",
+      "sha256": "424276dafde3f357cc4c1b687d49669f9bf6928d7acdbcfb5dfc9ad2d4d705e3",
+      "sha512": "4a95ac01646ae70f81889da7e40287fbec53e11115b742797e3440abcf798482c8de55fe2eedaca7b7f1c5a7259216719ef8abd227e2b86145d1b95f60126d97"
     },
     {
       "path": "docs/verifier.html",
@@ -64,14 +24,39 @@
       "sha512": "4a95ac01646ae70f81889da7e40287fbec53e11115b742797e3440abcf798482c8de55fe2eedaca7b7f1c5a7259216719ef8abd227e2b86145d1b95f60126d97"
     },
     {
-      "path": "evidence/MANIFEST.json",
-      "sha256": "203eb1a410fde7d75dec34e1cec8ab46f4809a5e712951cc36f31ef6e7cf673d",
-      "sha512": "3b7f16d705b2164e57da6977e083df5dea257c2886df8d149e505be054a4c5e5e77f9f7da6080afafefd9c8e306581f1c6820f38867b7c98e23987dadb09d94d"
+      "path": "docs/index.html",
+      "sha256": "078ff894a0daab57212de815b904da4d1f20c9e0011f5ed596afee6b2b3d8962",
+      "sha512": "dce0c3534a3a2202563393e86850b5b54ea5418c8f31cb1138407c91b2ee6fb6ddc3e026cffbe5b40cad92069c3e8ccdfd49e5a10a83f356775aa849d3b55c0c"
     },
     {
-      "path": "evidence/MANIFEST.json.ots",
-      "sha256": "0880e70bbd29815ec439916602848f297f8b3fa306c5fadd59895efa63101fdc",
-      "sha512": "c004714d2c6fe711f7325b46ffc6cc99a078f7400b9ee1a3381162d9569859ff06489556cd8843c4259d19e9c9653791de193cc7c8190d0c7012181957b6ed65"
+      "path": "docs/certificado.html",
+      "sha256": "caa9244e0b6dd5daf74e4389ee0509deb69f0fa25e018f3849403a1c4468f755",
+      "sha512": "43710913294a535d798d0beed8f873396e698521b58c584aecb0e1a70a46f63854347b688a3e0f356819aadd50512cded791757243546f13ceec67d14b9844a4"
+    },
+    {
+      "path": "docs/ots/certificado-ots.ots",
+      "sha256": "355f500054833c7505343201fcd24e0e96daa0ca60e609aa60d449e480985e16",
+      "sha512": "fef65fb7fb4f950e619436db63b9f9012581f92e84160ce8e2a2506ea5c59120846d0bddebfbc79643d00adeda9f197201946866a0d776dc603e08bc7c193b23"
+    },
+    {
+      "path": "evidence/ml-dsa-65-public.pem",
+      "sha256": "48d10dad977dc13831d10b1529d4267db7a71a66f361fe3f4e50e4a11fea041f",
+      "sha512": "deca24e09ca409cb0909f398ec9c57b4d4d22894723f5e38fb23b306023dc10a3ccecbeb7505bf15b27640bae70d89ac22a9a58c8d2352a4ad992170a859e7fb"
+    },
+    {
+      "path": "scripts/keygen.py",
+      "sha256": "ba874e9ab5c845aba16db2c9c77ae989839ae0e4b888085d6b1bb773b9e2e8b0",
+      "sha512": "28b535bd8392258a97a8c4900477df484a21ee67b628bb7bf23cb280f5afd3841ad754ee6e44191d4e159ec3e7853441569cd5aa0fdbe7d9b9e0de169a5cd5d8"
+    },
+    {
+      "path": "scripts/sellar.py",
+      "sha256": "f6082a4368723f862f197cf027841f7e451fa7736ef36dc75055df803d95c015",
+      "sha512": "d023a7aba24e3b1a63a2dc43d58aaeb061a50e8fbbbcc97a6bcbf690936e76598df48edf02c3a0d7897633749312c1f928f625b5a5499f4c8472554cecb90779"
+    },
+    {
+      "path": "tests/test_tamper.py",
+      "sha256": "6f6a15045fb395362bb74b5786057b788a43d5ee106a176d9be7d28c444dd695",
+      "sha512": "519a3e8d6c73fecdc5e2b01984b68369ca0935a69a669930d43235c949c8eac97d872575a7c4c7b8d98036fe3aecc74045a9de68c0a9a3ed5baafbf540470c20"
     },
     {
       "path": "evidence/legal/DECLARACION-AUTORIA-51-49.md",
@@ -82,51 +67,7 @@
       "path": "evidence/legal/EVIDENCIA-FORENSE.txt",
       "sha256": "511dcb14fdf403058b43517a7f10bab216c430bb0e17a1c719df277495f366a7",
       "sha512": "05c6453b5051438a68a3324a2aa483530a107673dfde20dc88623f5d49a09c682884a1e9b01d68926bef60dfec45bc2cfb9e7513ac64fb8cc985fc44b48ef4ae"
-    },
-    {
-      "path": "infra/Caddyfile",
-      "sha256": "00f6a523d75a71fcab851a6655265acc5757bbd5815078b631bc33383c3b1a83",
-      "sha512": "5613fd23eca3c1b84c584404e0bd9ac4d1547e210627c45388dc7b0886774012bb0ce37a5cefe733ff04b5a7c9c274712e72798ca49003cfaea3bd468759240e"
-    },
-    {
-      "path": "infra/Dockerfile",
-      "sha256": "5c1d71b89e7980049f19c34cca450b4d9845f88d8df060603c3f5a5c591c3e03",
-      "sha512": "cf6af940e4b73082c4a7165c0c1363652e8cd6b8ed73fb5f1a82554d67cbf20534dd23f58dae4f31cf329b2a50b6f2905880d7a5ae8cc2272f1de95d8df6db30"
-    },
-    {
-      "path": "keys/ed25519-private.pem",
-      "sha256": "035263fbb7f68ebd4f2511c98459514f3cceb18421ca9f18e997b5d89faba98b",
-      "sha512": "d00d0a31516440fc2c832717ab2b776970df7e92e36be75f3805bb6d7f91b6777218203df2b883eb406d3f75a807315a4047b8ab33b7c6ff8b6b1c647dfabba0"
-    },
-    {
-      "path": "keys/ed25519-public.pem",
-      "sha256": "d2476ffef89d762bf0a2819873376a7e93d640dad93164224dfc1aa0da4ec1c7",
-      "sha512": "9ca68efcebe71c4a7323a0b466ce7aeef44d07501d5b954c5ca4d6c5740c61a1fbab190e5059c7500aa0fa36076b52cc6bf91475bebdbc3b87bff14a8dd5ca2d"
-    },
-    {
-      "path": "scripts/keygen.py",
-      "sha256": "34c552d5cc69284672ce5f12656fbc7a4e4d62d22a19043a4fd857d51c059a50",
-      "sha512": "d5d0494ce87336626f143723273159d74798b434b59413ecb478e47b8a4da70cb7cf53945802eb353e79d791ab5ba769feacaec43037f8f75c44c2363be21c37"
-    },
-    {
-      "path": "scripts/pq_keygen.py",
-      "sha256": "c9633bb0c7941e4c5960aaca4e6fb570e7219696749a398b048ebd8c9342ee50",
-      "sha512": "c81f96520df747276e781ebb101301e059cc06e7f3aed093bde002e3251250ad42f22b9d7e6f6664541f08b0f36dce1c3b02c341073ab13025ab07183deb7371"
-    },
-    {
-      "path": "src/verifier.html",
-      "sha256": "424276dafde3f357cc4c1b687d49669f9bf6928d7acdbcfb5dfc9ad2d4d705e3",
-      "sha512": "4a95ac01646ae70f81889da7e40287fbec53e11115b742797e3440abcf798482c8de55fe2eedaca7b7f1c5a7259216719ef8abd227e2b86145d1b95f60126d97"
-    },
-    {
-      "path": "tests/test_pro.py",
-      "sha256": "7c98d4e6bb82cb16f21d31ce0a6ce0690436bc6d5ca97764505e9086739dca4d",
-      "sha512": "5f36964ee42a6393e2cb461fedb2fc94923cb109f0da4b78471b6381cca50700a5002005e22180e4658aa0a7e506ca4cc09aa615e001eae922d0d70e0548a405"
-    },
-    {
-      "path": "tests/test_tamper.py",
-      "sha256": "e708e7597d5978837ed6622dec0be31eeb61cd097f50a3be764f024bb698f65d",
-      "sha512": "aebce862db4c05eb91c36437d797c161ba859f5b07563d621f48c3a3cd7c94617bfc85993dd8aff7a0b60517f7453d0c8700faa864bb4bcf56eaa8515afb12c5"
     }
-  ]
+  ],
+  "firma_hibrida": "Ed25519 + ML-DSA-65 FIPS 204 via OpenSSL 3.6.5"
 }

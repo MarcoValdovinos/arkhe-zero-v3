@@ -12,3 +12,6 @@ __pycache__/
 *.pem
 *_private*
 pq_*_private*
+# Excepcion ARKHE: publica ML-DSA si se sube, privada nunca
+!evidence/ml-dsa-65-public.pem
+!evidence/*.pem
