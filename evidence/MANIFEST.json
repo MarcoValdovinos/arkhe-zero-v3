@@ -35,13 +35,18 @@
     },
     {
       "path": "docs/index.html",
-      "sha256": "078ff894a0daab57212de815b904da4d1f20c9e0011f5ed596afee6b2b3d8962",
-      "sha512": "dce0c3534a3a2202563393e86850b5b54ea5418c8f31cb1138407c91b2ee6fb6ddc3e026cffbe5b40cad92069c3e8ccdfd49e5a10a83f356775aa849d3b55c0c"
+      "sha256": "f3ba153ac94e7c9396bdde3b1e8214adb860398a1a10bbcc59f2233ad6b46751",
+      "sha512": "d1e4fd6c15de8699a648f4740912dd08d5db81e2304cbb6677c1109098d39360c2b06d4a037aebbeb055337eb7db4ab3ca90a9572ece996c32cd922768d54d67"
     },
     {
       "path": "docs/verifier.html",
       "sha256": "424276dafde3f357cc4c1b687d49669f9bf6928d7acdbcfb5dfc9ad2d4d705e3",
       "sha512": "4a95ac01646ae70f81889da7e40287fbec53e11115b742797e3440abcf798482c8de55fe2eedaca7b7f1c5a7259216719ef8abd227e2b86145d1b95f60126d97"
+    },
+    {
+      "path": "evidence/legal-internacional/NOTA-HONESTA.md",
+      "sha256": "0c815c74ac8ec19bed332ff4eb9e298ecce2df9347643060a36c7254806ac4e1",
+      "sha512": "e084c72adb08fe381b9fd593bf27aed2ce74d54d36b824dff051ea2289ddb7c3d2a84f0317b3193e0467fdbd8b0be9c15d4849007f0380cd61bc6dc3c4d4e701"
     },
     {
       "path": "evidence/legal/DECLARACION-AUTORIA-51-49.md",
@@ -110,5 +115,5 @@
   "ots_estado": "ROTO ANTERIOR - re-sellar despues de congelar.",
   "guardianes_reales": "5 checks YAML, no IA.",
   "cincuenta_uno": "[PROPUESTA] Etiqueta puesta por el autor. No hay medicion de tokens humanos vs IA. No hay log. No es prueba ante INDAUTOR ni SCJN.",
-  "nota": "MANIFEST = lista de hashes. No prueba autoria. No prueba 51/49."
+  "nota": "MANIFEST = lista de hashes. No prueba autoria. No prueba 51/49. Web corregida a 5 guardianes, sin acta, sin Ed25519 inventado."
 }
