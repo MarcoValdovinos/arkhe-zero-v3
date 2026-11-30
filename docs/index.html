@@ -1,1 +1,44 @@
-<!DOCTYPE html><html><head><meta charset="utf-8"><title>ARKHE-ZERO v3 PRO</title></head><body><h1>ARKHE-ZERO v3 PRO</h1><p>Offline DSSE + SLSA v1.2 + DID:key + Ed25519. Sin trackers. Sin cookies.</p><a href="../verifier.html">Abrir verificador offline</a></body></html>
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ARKHE-ZERO v3 PRO — Sello Criptográfico 51% Humano / 49% IA</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#e8f0ff;background:#050816;overflow-x:hidden}
+.bg{position:fixed;inset:0;z-index:-2;background:linear-gradient(120deg,#050816,#0a1a4a,#0b3b3b,#2a0a5a,#050816);background-size:400% 400%;animation:move 18s ease infinite}
+@keyframes move{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+.bg2{position:fixed;inset:0;z-index:-1;opacity:.5;background-image:radial-gradient(#00ffc8 1px,transparent 1px),radial-gradient(#ffd700 1px,transparent 1px);background-size:60px 60px,90px 90px;animation:float 12s linear infinite}
+@keyframes float{from{background-position:0 0,0 0}to{background-position:60px 60px,-90px 90px}}
+.wrap{max-width:920px;margin:0 auto;padding:18px 14px 40px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.badge{background:#00ffc8;color:#000;font-weight:900;padding:6px 10px;border-radius:999px;font-size:12px}
+.badge2{border:1px solid #ffd700;color:#ffd700;padding:6px 10px;border-radius:999px;font-size:12px}
+h1{font-size:42px;line-height:.95;margin:18px 0 6px;letter-spacing:-1px}h1 span{color:#00ffc8}h1 i{color:#ffd700;font-style:normal}
+.sub{color:#cbd5ff;font-size:16px;line-height:1.5}
+.card{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);backdrop-filter:blur(8px);border-radius:18px;padding:16px;margin:14px 0}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}@media(max-width:640px){.grid{grid-template-columns:1fr}h1{font-size:34px}}
+.btn{display:block;text-align:center;padding:14px;border-radius:14px;text-decoration:none;font-weight:900;margin:8px 0}
+.btn-main{background:#00ffc8;color:#000}.btn-gold{background:#ffd700;color:#000}.btn-dark{background:#111a3a;color:#fff;border:1px solid #fff}.btn-outline{border:2px solid #00ffc8;color:#00ffc8}
+code{background:#000;padding:2px 6px;border-radius:6px;word-break:break-all;font-size:12px}
+table{width:100%;border-collapse:collapse;font-size:14px}td,th{border-bottom:1px solid rgba(255,255,255,.15);padding:8px 4px;text-align:left;vertical-align:top}
+.kpi{display:flex;gap:10px;flex-wrap:wrap}.kpi div{flex:1;min-width:140px;background:#00000055;border:1px solid #00ffc855;border-radius:14px;padding:12px;text-align:center}.kpi b{font-size:26px;display:block;color:#00ffc8}
+details{background:#00000044;border-radius:12px;padding:12px;margin:8px 0}summary{font-weight:900;cursor:pointer}
+.footer{font-size:12px;color:#9aa8cc;text-align:center;margin-top:20px}
+</style></head><body><div class="bg"></div><div class="bg2"></div><div class="wrap">
+<div class="top"><span class="badge">● EN VIVO • 3 GUARDIANES EN VERDE</span><span class="badge2">TOLUCA-GLOBAL</span></div>
+<h1>ARKHE-ZERO <span>v3 PRO</span><br><i>Sello criptográfico</i><br>51% Humano / 49% IA</h1>
+<p class="sub"><b>¿Qué es?</b> Una acta de nacimiento criptográfica para tu código. Prueba quién lo creó, cuándo, con qué licencia y que nadie lo alteró. <b>Sin internet. Sin Google. Sin OIDC.</b> Funciona en tu teléfono, en Termux, en Brave.</p>
+<div class="kpi"><div><b>18</b>tests passed</div><div><b>3/3</b>Guardianes</div><div><b>7</b>archivos sellados</div><div><b>51/49</b>gobernanza</div></div>
+<a class="btn btn-main" href="verifier.html">▶ ABRIR VERIFICADOR OFFLINE</a>
+<a class="btn btn-gold" href="https://github.com/MarcoValdovinos/arkhe-zero-v3" target="_blank" rel="noopener">⬢ VER REPO EN GITHUB</a>
+<div class="grid"><a class="btn btn-dark" href="https://github.com/MarcoValdovinos/arkhe-zero-v3/blob/main/evidence/MANIFEST.json" target="_blank" rel="noopener">📄 VER MANIFEST.json</a><a class="btn btn-dark" href="https://github.com/MarcoValdovinos/arkhe-zero-v3/blob/main/LICENSE" target="_blank" rel="noopener">⚖️ VER LICENCIA</a></div>
+<div class="card"><h2>🎯 ¿Para qué sirve todo esto?</h2><p>Hoy, si haces código con ayuda de IA, <b>¿cómo pruebas que fue tuyo?</b> GitHub dice cuándo lo subiste, pero no si lo hiciste tú. La SCJN ya dijo en 2025: lo hecho 100% por IA no se registra en México. Solo lo humano se registra.</p><p><b>ARKHE-ZERO resuelve eso:</b> Tú decides, tú revisas, tú firmas. La IA ayuda, no es la autora. Tu sello <code>51% Humano / 49% IA</code> es tu propuesta de gobernanza.</p><table><tr><th>Problema</th><th>Solución ARKHE</th></tr><tr><td>Te roban el código</td><td>Tu firma Ed25519 prueba que eres el autor original</td></tr><tr><td>Te alteran 1 byte</td><td>SHA256 cambia y el verificador dice RECHAZADO</td></tr><tr><td>Te borran la fecha</td><td>OTS anclado a Bitcoin deja fecha que nadie puede mover</td></tr><tr><td>Te quitan internet</td><td>Verificador HTML offline, sin servidor</td></tr></table></div>
+<div class="card"><h2>🔐 ¿Cómo funciona el sello? 4 capas</h2>
+<details open><summary>1. Huella — SHA256</summary><p>Cada archivo tiene su huella. Ejemplo <code>verifier.html</code>: <code>424276da...</code> Si cambias 1 letra, cambia toda la huella.</p></details>
+<details open><summary>2. Firma — Ed25519 + DID:key</summary><p>Tú firmas con tu llave privada que solo está en tu teléfono. La pública es <code>MCowBQYDK2VwAyEAo7cE4vX...</code> Nadie puede falsificar tu firma sin tu privada.</p></details>
+<details open><summary>3. Manifiesto — MANIFEST.json</summary><p>Es la lista oficial de huellas + licencia + gobernanza. Si alguien borra LICENSE o cambia un archivo, MANIFEST ya no coincide y Guardian 02 lo detecta.</p></details>
+<details open><summary>4. Fecha — OTS a Bitcoin</summary><p>Prueba de que tu MANIFEST existía en esa fecha. Es indicio, no constancia NOM-151, pero es mejor que una captura de pantalla.</p></details></div>
+<div class="card"><h2>⚖️ Licencia — PolyForm Noncommercial 1.0.0</h2><p><b>Sí puedes:</b> ver, copiar para aprender, usar para estudio, compartir con mi nombre.</p><p><b>No puedes:</b> venderlo, usarlo en producto comercial, ganar dinero con él, decir que es tuyo, entrenar IA con él.</p><p>Para uso comercial, se negocia licencia comercial directo con el autor: <b>Marco Antonio Rojas Valdovinos</b>.</p><a class="btn btn-outline" href="https://github.com/MarcoValdovinos/arkhe-zero-v3/blob/main/LICENSE" target="_blank" rel="noopener">LEER LICENCIA COMPLETA</a></div>
+<div class="card"><h2>🧪 Cómo probar que no miente</h2><ol><li>Abre el verificador offline</li><li>Sube <code>verifier.html</code> o <code>MANIFEST.json</code></li><li>Si sale VERIFICADO, es original</li><li>Cambia 1 letra y vuelve a subir, debe decir RECHAZADO</li><li>Revisa en GitHub que los 3 Guardianes estén en verde</li></ol><p><b>Guardianes:</b> 01 OpSec = sin secretos ni trackers. 02 Integridad = MANIFEST coincide. 03 Legal = licencia presente.</p></div>
+<div class="card"><h2>🛡️ ¿Qué NO hace este sello?</h2><p>❌ No te rastrea &nbsp; ❌ No manda datos a Google / Facebook &nbsp; ❌ No tiene Analytics &nbsp; ❌ No sabe dónde estás. Es lo contrario a un tracker: es prueba, no vigilancia.</p></div>
+<a class="btn btn-main" href="verifier.html">▶ PROBAR VERIFICADOR AHORA</a>
+<div class="footer">(c) 2026 Marco Antonio Rojas Valdovinos — TOLUCA-GLOBAL | 51% Humano / 49% IA | PolyForm Noncommercial 1.0.0 | NO ENTRENAR IA | KINTSUGI: grietas doradas activas</div>
+</div></body></html>
