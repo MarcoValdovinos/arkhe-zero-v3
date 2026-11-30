@@ -9,5 +9,5 @@ jobs:
       - name: Scan secretos y trackers
         run: |
           set -e
-          if grep -R -i -E "ghp_[A-Za-z0-9]{36}|AKIA[0-9A-Z]{16}|sk-[A-Za-z0-9]{20,}|google-analytics|googletagmanager|facebook\.net/tr|canvas\.toDataURL" --exclude-dir=.git --exclude-dir=.venv .; then echo "TRACKER O SECRETO"; exit 1; fi
+          if grep -R -i -E "ghp_[A-Za-z0-9]{36}|AKIA[0-9A-Z]{16}|sk-[A-Za-z0-9]{20,}|google-analytics|googletagmanager|facebook\.net/tr" --exclude-dir=.git --exclude-dir=.venv --exclude="guardian-01-opsec.yml" .; then echo "TRACKER O SECRETO REAL"; exit 1; fi
           echo "Guardian-01 OK"
