@@ -1,7 +1,12 @@
 {
   "gobernanza": "[PROPUESTA] 51% Humano / 49% IA",
   "licencia": "PolyForm Noncommercial 1.0.0",
+  "autor": "Marco Antonio Rojas Valdovinos",
   "archivos": [
+    {
+      "path": "LICENSE",
+      "sha256": "f3f98d7db0ff4420ca86329172a7f26834b8f436607428226671fd5b7f16ed9a"
+    },
     {
       "path": "src/verifier.html",
       "sha256": "424276dafde3f357cc4c1b687d49669f9bf6928d7acdbcfb5dfc9ad2d4d705e3"
