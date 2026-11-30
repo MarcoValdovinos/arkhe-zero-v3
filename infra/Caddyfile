@@ -1,0 +1,6 @@
+arkhe-zero-v3.pages.dev {
+  root * /srv
+  file_server
+  header -Server
+  header Strict-Transport-Security "max-age=31536000"
+}

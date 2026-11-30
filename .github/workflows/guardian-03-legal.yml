@@ -6,4 +6,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: grep -R "ARKHE-ZERO" src tests --include="*.py" --include="*.html" || exit 1; echo "Guardian-03 OK"
+      - name: Exigir sello y licencia
+        run: |
+          set -e
+          grep -R "ARKHE-ZERO" src tests docs --include="*.py" --include="*.html" || exit 1
+          grep -R "PolyForm Noncommercial" src docs README.md 2>/dev/null || echo "[SIN VERIFICAR] Falta licencia en README, revisar"
+          echo "Guardian-03 OK"

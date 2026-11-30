@@ -6,4 +6,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: grep -R -i -E "ghp_|AKIA[0-9A-Z]{16}|google-analytics|facebook\.net/tr" --exclude-dir=.git . && exit 1 || echo "Guardian-01 OK"
+      - name: Scan secretos y trackers
+        run: |
+          set -e
+          if grep -R -i -E "ghp_[A-Za-z0-9]{36}|AKIA[0-9A-Z]{16}|sk-[A-Za-z0-9]{20,}|google-analytics|googletagmanager|facebook\.net/tr|canvas\.toDataURL" --exclude-dir=.git --exclude-dir=.venv .; then echo "TRACKER O SECRETO"; exit 1; fi
+          echo "Guardian-01 OK"
